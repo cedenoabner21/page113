@@ -306,51 +306,75 @@
         </section>
     </main>
 
-    <!-- ================= VISTA: PORTAFOLIO ================= -->
+    <!-- ================= VISTA: PORTAFOLIO (ACTUALIZADA) ================= -->
     <main id="vista-portafolio" class="vista hidden">
         <section id="portafolio" class="caja-animada px-6 md:px-10 py-20 text-center bg-slate-950">
             <h2 class="text-3xl font-bold mb-12 text-slate-100">Nuestro trabajo</h2>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Proyecto 1: Abg. Martha Solano (Completado) -->
                 <article
                     class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
-                    <p class="font-bold mb-4 text-slate-100">Proyecto MS</p>
+                    <div class="flex items-center justify-between w-full gap-2 mb-4">
+                        <p class="font-bold text-slate-100 text-left">abgmarthasolano.com</p>
+                        <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 shrink-0">
+                            Completado
+                        </span>
+                    </div>
                     <div class="mockup-browser w-full mb-6">
                         <div class="mockup-bar" aria-hidden="true">
                             <span class="mockup-dot bg-red-400"></span>
                             <span class="mockup-dot bg-yellow-400"></span>
                             <span class="mockup-dot bg-green-400"></span>
                         </div>
-                        <div class="bg-slate-800 p-4">
-                            <img src="img/logo-ms.png" alt="Proyecto MS" width="300" height="150" loading="lazy"
-                                decoding="async" class="w-full h-[150px] object-contain">
+                        <div class="bg-slate-800 p-4 flex flex-col items-center justify-center h-[150px] gap-2">
+                            <img src="img/logo-ms.png" alt="Abg. Martha Solano" width="220" height="90" loading="lazy"
+                                decoding="async" class="max-h-[80px] w-auto object-contain">
+                            <span class="text-xs text-slate-300 font-semibold">Abg. Martha Solano</span>
                         </div>
                     </div>
-                    <p class="text-sm text-slate-400 mb-6">Branding y mockup para una propuesta visual moderna.</p>
-                    <button
-                        class="boton-detalles w-full border-2 border-slate-700 text-slate-300 py-2 rounded font-bold transition-colors duration-300 hover:bg-slate-700 hover:text-white">Detalles</button>
+                    <p class="text-sm text-slate-400 mb-6">
+                        Sitio web jurídico para asesoría familiar y patrimonial en Santo Domingo, herencias, regularización y atención a distancia.
+                    </p>
+                    <a href="https://abgmarthasolano.com" target="_blank" rel="noopener noreferrer"
+                        class="boton-detalles w-full mt-auto border-2 border-slate-700 text-slate-300 py-2 rounded font-bold transition-colors duration-300 hover:bg-esmeralda hover:border-esmeralda hover:text-slate-950">
+                        Visitar sitio
+                    </a>
                 </article>
 
+                <!-- Proyecto 2: KAVOD Auto Detailing (En desarrollo) -->
                 <article
                     class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
-                    <p class="font-bold mb-4 text-slate-100">Proyecto Kid</p>
+                    <div class="flex items-center justify-between w-full gap-2 mb-4">
+                        <p class="font-bold text-slate-100 text-left">kavodautodetailing.com</p>
+                        <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 shrink-0">
+                            En desarrollo
+                        </span>
+                    </div>
                     <div class="mockup-browser w-full mb-6">
                         <div class="mockup-bar" aria-hidden="true">
                             <span class="mockup-dot bg-red-400"></span>
                             <span class="mockup-dot bg-yellow-400"></span>
                             <span class="mockup-dot bg-green-400"></span>
                         </div>
-                        <div class="bg-gradient-to-br from-esmeralda/10 via-slate-800 to-slate-900 p-4">
+                        <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-esmeralda/10 p-4">
                             <div
-                                class="h-[150px] rounded-xl bg-slate-800 border border-dashed border-esmeralda/40 flex items-center justify-center text-slate-400 text-lg font-bold">
-                                Landing mockup</div>
+                                class="h-[150px] rounded-xl bg-slate-900/90 border border-dashed border-esmeralda/40 flex flex-col items-center justify-center px-3 text-center">
+                                <span class="text-base font-extrabold tracking-widest text-slate-100">KAVOD</span>
+                                <span class="text-[11px] uppercase tracking-widest text-slate-400 mt-1">Mobile Auto Detailing · Miami-Dade</span>
+                            </div>
                         </div>
                     </div>
-                    <p class="text-sm text-slate-400 mb-6">Diseño de concepto para plataforma infantil y educativa.</p>
-                    <button
-                        class="boton-detalles w-full border-2 border-slate-700 text-slate-300 py-2 rounded font-bold mt-auto transition-colors duration-300 hover:bg-slate-700 hover:text-white">Detalles</button>
+                    <p class="text-sm text-slate-400 mb-6">
+                        Plataforma web en desarrollo para servicios móviles de Reconditioning, Vehicle Appearance, Surface Care y cotizaciones.
+                    </p>
+                    <a href="https://kavodautodetailing.com" target="_blank" rel="noopener noreferrer"
+                        class="boton-detalles w-full mt-auto border-2 border-slate-700 text-slate-300 py-2 rounded font-bold transition-colors duration-300 hover:bg-esmeralda hover:border-esmeralda hover:text-slate-950">
+                        Ver avance
+                    </a>
                 </article>
 
+                <!-- Proyecto 3: Próximamente -->
                 <article
                     class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
                     <p class="font-bold mb-4 text-slate-100">Proyecto 3</p>
@@ -368,14 +392,14 @@
                     </div>
                     <p class="text-sm text-slate-400 mb-6">Próximo proyecto en proceso para cartera web de la agencia.
                     </p>
-                    <button
+                    <button type="button"
                         class="boton-detalles w-full border-2 border-slate-700 text-slate-300 py-2 rounded font-bold mt-auto transition-colors duration-300 hover:bg-slate-700 hover:text-white">Próximamente</button>
                 </article>
             </div>
         </section>
     </main>
 
-    <!-- ================= VISTA: NOSOTROS (Con borde verde permanente en las fotos) ================= -->
+    <!-- ================= VISTA: NOSOTROS ================= -->
     <main id="vista-nosotros" class="vista hidden">
         <section id="nosotros" class="caja-animada bg-slate-900 px-6 md:px-10 py-20">
             <h2 class="text-3xl font-bold text-center mb-16 text-slate-100">El origen de Page113</h2>
@@ -388,7 +412,6 @@
                         emprendedores a crecer sin perder tiempo en lo técnico.
                     </p>
                 </div>
-                <!-- Borde verde permanente con border-esmeralda (hover(true) visual) -->
                 <div class="w-full md:w-[45%] overflow-hidden rounded-xl shadow-lg border-2 border-esmeralda shadow-emerald-500/10">
                     <img src="img/photo-abner.PNG" alt="Abner programando" width="600" height="320" loading="lazy"
                         decoding="async" class="w-full h-[250px] md:h-[320px] object-cover object-center">
@@ -404,7 +427,6 @@
                         un dato técnico convertido en marca.
                     </p>
                 </div>
-                <!-- Borde verde permanente aplicado también a este bloque/tarjeta de identidad -->
                 <div
                     class="w-full md:w-[45%] bg-gradient-to-br from-esmeralda to-slate-900 text-white h-[250px] flex items-center justify-center rounded-xl font-bold p-6 text-center shadow-lg border-2 border-esmeralda shadow-emerald-500/10">
                     <div>
