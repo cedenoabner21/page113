@@ -1,3 +1,7 @@
+html {
+    font-size: 14px; /* Prueba con 14px o 15px */
+}
+
 body {
     font-family: 'Plus Jakarta Sans', sans-serif;
 }
