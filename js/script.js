@@ -155,7 +155,14 @@ document.addEventListener('DOMContentLoaded', function () {
         if (vistaNueva === vistaActual) {
             const anclaInterna = document.querySelector(idDestino);
             if (anclaInterna) {
-                anclaInterna.scrollIntoView({ behavior: 'smooth' });
+                // FIX: Scroll calculando el alto del header
+                if (idDestino === '#inicio') {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                } else {
+                    const headerOffset = 100; 
+                    const posicion = anclaInterna.getBoundingClientRect().top + window.scrollY - headerOffset;
+                    window.scrollTo({ top: posicion, behavior: 'smooth' });
+                }
             }
             return;
         }
@@ -179,11 +186,16 @@ document.addEventListener('DOMContentLoaded', function () {
                 vistaNueva.classList.remove('vista-oculta');
 
                 // FIX: si el destino es una sección interna de la nueva vista, scrollear a ella
-                // (necesario para #paquetes, #testimonios, #faq cuando vienes de otra vista)
                 const anclaInterna = document.querySelector(idDestino);
                 if (anclaInterna && vistaNueva.contains(anclaInterna)) {
                     requestAnimationFrame(function () {
-                        anclaInterna.scrollIntoView({ behavior: 'smooth' });
+                        if (idDestino === '#inicio') {
+                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                        } else {
+                            const headerOffset = 100; // Altura del menú
+                            const posicion = anclaInterna.getBoundingClientRect().top + window.scrollY - headerOffset;
+                            window.scrollTo({ top: posicion, behavior: 'smooth' });
+                        }
                     });
                 }
             });

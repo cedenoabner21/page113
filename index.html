@@ -59,7 +59,7 @@
 
         <!-- ================= VISTA: INICIO (FIX: <main> → <div>) ================= -->
         <div id="vista-inicio" class="vista">
-            <section id="inicio" class="caja-animada scroll-mt-28">
+            <section id="inicio" class="caja-animada ">
                 <!-- HERO -->
                 <div class="max-w-4xl mx-auto px-6 pt-12 pb-16 text-center flex flex-col items-center">
                     <span
@@ -212,7 +212,7 @@
             </section>
 
             <!-- CÓMO TRABAJAMOS -->
-            <section id="como-trabajamos" class="px-6 md:px-10 py-20 bg-slate-950 scroll-mt-28">
+            <section id="como-trabajamos" class="px-6 md:px-10 py-20 bg-slate-950 ">
                 <div class="max-w-5xl mx-auto text-center">
                     <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Cómo trabajamos</p>
                     <h2 class="text-3xl md:text-4xl font-bold mb-12 text-slate-100">Un proceso claro para que no te
@@ -252,7 +252,7 @@
             </section>
 
             <!-- SERVICIOS -->
-            <section id="servicios" class="caja-animada py-20 bg-slate-950 scroll-mt-28">
+            <section id="servicios" class="caja-animada py-20 bg-slate-950 ">
                 <div class="w-full max-w-6xl mx-auto px-4">
                     <div class="text-center mb-16">
                         <h2 class="text-4xl md:text-5xl font-extrabold text-slate-100 mb-4">Nuestros Servicios</h2>
@@ -334,7 +334,7 @@
             </section>
 
             <!-- PAQUETES / PRECIOS ORIENTATIVOS -->
-            <section id="paquetes" class="px-6 md:px-10 py-20 bg-slate-950 border-t border-slate-800 scroll-mt-28">
+            <section id="paquetes" class="px-6 md:px-10 py-20 bg-slate-950 border-t border-slate-800 ">
                 <div class="max-w-5xl mx-auto">
                     <div class="text-center mb-16">
                         <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Precios claros</p>
@@ -407,7 +407,7 @@
             </section>
 
             <!-- TESTIMONIOS / CASOS -->
-            <section id="testimonios" class="px-6 md:px-10 py-20 bg-slate-900/50 border-t border-slate-800 scroll-mt-28">
+            <section id="testimonios" class="px-6 md:px-10 py-20 bg-slate-900/50 border-t border-slate-800 ">
                 <div class="max-w-5xl mx-auto">
                     <div class="text-center mb-16">
                         <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Casos reales</p>
@@ -458,7 +458,7 @@
             </section>
 
             <!-- FAQ -->
-            <section id="faq" class="px-6 md:px-10 py-20 bg-slate-950 border-t border-slate-800 scroll-mt-28">
+            <section id="faq" class="px-6 md:px-10 py-20 bg-slate-950 border-t border-slate-800 ">
                 <div class="max-w-3xl mx-auto">
                     <div class="text-center mb-12">
                         <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Dudas frecuentes</p>
@@ -530,7 +530,7 @@
 
         <!-- ================= VISTA: PORTAFOLIO (FIX: <main> → <div>) ================= -->
         <div id="vista-portafolio" class="vista hidden">
-            <section id="portafolio" class="caja-animada px-6 md:px-10 py-20 text-center bg-slate-950 scroll-mt-28">
+            <section id="portafolio" class="caja-animada px-6 md:px-10 py-20 text-center bg-slate-950 ">
                 <h2 class="text-3xl font-bold mb-4 text-slate-100">Nuestro trabajo</h2>
                 <p class="text-slate-400 mb-12 max-w-2xl mx-auto">Cada proyecto cuenta qué necesitaba el negocio, qué
                     se construyó y qué se entregó. Sin humo, sin promesas vacías.</p>
@@ -658,7 +658,7 @@
 
         <!-- ================= VISTA: NOSOTROS (FIX: <main> → <div>) ================= -->
         <div id="vista-nosotros" class="vista hidden">
-            <section id="nosotros" class="caja-animada bg-slate-900 px-6 md:px-10 py-20 scroll-mt-28">
+            <section id="nosotros" class="caja-animada bg-slate-900 px-6 md:px-10 py-20">
                 <h2 class="text-3xl font-bold text-center mb-16 text-slate-100">El origen de Page113</h2>
 
                 <div class="flex flex-col md:flex-row items-center justify-between mb-16 gap-8">
@@ -685,20 +685,18 @@
                             en equipo: un dato técnico convertido en marca.
                         </p>
                     </div>
-                    <div
-                        class="w-full md:w-[45%] bg-gradient-to-br from-esmeralda to-slate-900 text-white h-[250px] flex items-center justify-center rounded-xl font-bold p-6 text-center shadow-lg border-2 border-esmeralda shadow-emerald-500/10">
-                        <div>
-                            <div class="text-5xl mb-3">AM</div>
-                            <div class="text-lg">Page113</div>
-                        </div>
-                    </div>
+					<!-- Infografía de la marca -->
+					<div class="w-full md:w-[45%] overflow-hidden rounded-xl shadow-lg border-2 border-esmeralda shadow-emerald-500/10 bg-slate-950 flex items-center justify-center">
+						<img src="img/ideacion_logoam_page113.jpeg" alt="Infografía del origen y construcción de la marca Page113" width="600" height="320" loading="lazy"
+						decoding="async" class="w-full h-auto object-contain">
+					</div>
                 </div>
             </section>
         </div>
 
         <!-- ================= VISTA: CONTACTO (FIX: <main> → <div>) ================= -->
         <div id="vista-contacto" class="vista hidden">
-            <section id="contacto" class="bg-slate-950 px-6 md:px-10 py-20 text-center border-t border-slate-800 scroll-mt-28">
+            <section id="contacto" class="bg-slate-950 px-6 md:px-10 py-20 text-center border-t border-slate-800 ">
                 <div class="max-w-3xl mx-auto">
                     <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Contáctanos</p>
                     <h2 class="text-3xl md:text-4xl font-bold mb-6 text-slate-100">Hablemos sobre tu próximo proyecto
