@@ -132,6 +132,9 @@ document.addEventListener('DOMContentLoaded', function () {
         '#inicio': document.getElementById('vista-inicio'),
         '#servicios': document.getElementById('vista-inicio'),       // servicios está dentro de la vista inicio
         '#como-trabajamos': document.getElementById('vista-inicio'),  // idem
+        '#paquetes': document.getElementById('vista-inicio'),         // FIX: añadido (sección dentro de vista inicio)
+        '#testimonios': document.getElementById('vista-inicio'),      // FIX: añadido (sección dentro de vista inicio)
+        '#faq': document.getElementById('vista-inicio'),              // FIX: añadido (sección dentro de vista inicio)
         '#portafolio': document.getElementById('vista-portafolio'),
         '#nosotros': document.getElementById('vista-nosotros'),
         '#contacto': document.getElementById('vista-contacto')
@@ -174,6 +177,15 @@ document.addEventListener('DOMContentLoaded', function () {
             // Forzar reflow y quitar la clase de ocultamiento
             requestAnimationFrame(function () {
                 vistaNueva.classList.remove('vista-oculta');
+
+                // FIX: si el destino es una sección interna de la nueva vista, scrollear a ella
+                // (necesario para #paquetes, #testimonios, #faq cuando vienes de otra vista)
+                const anclaInterna = document.querySelector(idDestino);
+                if (anclaInterna && vistaNueva.contains(anclaInterna)) {
+                    requestAnimationFrame(function () {
+                        anclaInterna.scrollIntoView({ behavior: 'smooth' });
+                    });
+                }
             });
 
             vistaActual = vistaNueva;
@@ -236,6 +248,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     /* ---------- Manejo de hash inicial ---------- */
+    // FIX: ahora también funciona con #paquetes, #testimonios y #faq al cargar la URL directamente
     if (window.location.hash && vistas[window.location.hash]) {
         mostrarVista(window.location.hash);
     }

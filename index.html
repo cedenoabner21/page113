@@ -54,692 +54,706 @@
         </a>
     </header>
 
-    <!-- ================= VISTA: INICIO ================= -->
-    <main id="vista-inicio" class="vista">
-        <section id="inicio" class="caja-animada">
-            <!-- HERO -->
-            <div class="max-w-4xl mx-auto px-6 pt-12 pb-16 text-center flex flex-col items-center">
-                <span
-                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-6">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true"></span>
-                    Páginas web para negocios reales
-                </span>
+    <!-- ================= MAIN: wrapper único (FIX: un solo <main> por documento) ================= -->
+    <main>
 
-                <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
-                    Tu negocio, <span
-                        class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-200">visible
-                        y confiable</span> en internet
-                </h1>
+        <!-- ================= VISTA: INICIO (FIX: <main> → <div>) ================= -->
+        <div id="vista-inicio" class="vista">
+            <section id="inicio" class="caja-animada">
+                <!-- HERO -->
+                <div class="max-w-4xl mx-auto px-6 pt-12 pb-16 text-center flex flex-col items-center">
+                    <span
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true"></span>
+                        Páginas web para negocios reales
+                    </span>
 
-                <p class="text-lg sm:text-xl text-slate-400 max-w-2xl font-normal leading-relaxed mb-8">
-                    Diseñamos páginas web que te traen consultas, pedidos y citas reales. Sin enredos técnicos,
-                    con precios claros y acompañamiento de principio a fin.
-                </p>
+                    <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                        Tu negocio, <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-200">visible
+                            y confiable</span> en internet
+                    </h1>
 
-                <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto mb-12">
-                    <a href="#contacto"
-                        class="enlace-vista px-8 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold transition-all shadow-lg shadow-emerald-500/20 text-center">
-                        Cotizar mi proyecto
-                    </a>
-                    <a href="#portafolio"
-                        class="enlace-vista px-8 py-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 font-semibold transition-all text-center">
-                        Ver trabajos previos
-                    </a>
+                    <p class="text-lg sm:text-xl text-slate-400 max-w-2xl font-normal leading-relaxed mb-8">
+                        Diseñamos páginas web que te traen consultas, pedidos y citas reales. Sin enredos técnicos,
+                        con precios claros y acompañamiento de principio a fin.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto mb-12">
+                        <a href="#contacto"
+                            class="enlace-vista px-8 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold transition-all shadow-lg shadow-emerald-500/20 text-center">
+                            Cotizar mi proyecto
+                        </a>
+                        <a href="#portafolio"
+                            class="enlace-vista px-8 py-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 font-semibold transition-all text-center">
+                            Ver trabajos previos
+                        </a>
+                    </div>
+
+                    <div
+                        class="pt-8 border-t border-slate-800/80 w-full grid grid-cols-2 md:grid-cols-3 gap-4 text-slate-400 text-sm">
+                        <div><strong class="text-white block text-lg font-bold">100%</strong> Optimizado para móviles
+                        </div>
+                        <div><strong class="text-white block text-lg font-bold">&lt; 1.5s</strong> Tiempo de carga</div>
+                        <div class="col-span-2 md:col-span-1"><strong
+                                class="text-white block text-lg font-bold">SEO</strong> Listo para Google</div>
+                    </div>
                 </div>
 
+                <!-- DOS CAMINOS -->
+                <div class="px-6 md:px-10 py-16 border-t border-slate-800">
+                    <div class="max-w-4xl mx-auto text-center">
+                        <p class="text-esmeralda font-bold uppercase tracking-widest mb-3">¿Dónde estás hoy?</p>
+                        <h2 class="text-2xl md:text-3xl font-bold mb-10 text-slate-100">Elige tu punto de partida</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <a href="#paquetes"
+                                class="block bg-slate-900 p-8 rounded-2xl border border-slate-800 hover:border-emerald-500/60 transition-all text-left">
+                                <div class="text-4xl mb-4" aria-hidden="true">🌱</div>
+                                <h3 class="text-xl font-bold text-slate-100 mb-3">Estoy empezando</h3>
+                                <p class="text-slate-400 text-sm mb-4">Quiero mi primera presencia digital para que me
+                                    encuentren y me contacten.</p>
+                                <span class="text-emerald-400 font-semibold text-sm">Ver paquete inicial →</span>
+                            </a>
+                            <a href="#contacto"
+                                class="enlace-vista block bg-slate-900 p-8 rounded-2xl border border-slate-800 hover:border-emerald-500/60 transition-all text-left">
+                                <div class="text-4xl mb-4" aria-hidden="true">🚀</div>
+                                <h3 class="text-xl font-bold text-slate-100 mb-3">Ya tengo negocio</h3>
+                                <p class="text-slate-400 text-sm mb-4">Quiero profesionalizar mi presencia y captar más
+                                    clientes con una web clara.</p>
+                                <span class="text-emerald-400 font-semibold text-sm">Mejorar mi web →</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LO QUE CONSTRUIMOS -->
                 <div
-                    class="pt-8 border-t border-slate-800/80 w-full grid grid-cols-2 md:grid-cols-3 gap-4 text-slate-400 text-sm">
-                    <div><strong class="text-white block text-lg font-bold">100%</strong> Optimizado para móviles</div>
-                    <div><strong class="text-white block text-lg font-bold">&lt; 1.5s</strong> Tiempo de carga</div>
-                    <div class="col-span-2 md:col-span-1"><strong
-                            class="text-white block text-lg font-bold">SEO</strong> Listo para Google</div>
-                </div>
-            </div>
+                    class="bg-slate-900 rounded-xl text-center px-6 md:px-10 py-16 mx-6 md:mx-10 my-16 shadow-sm border border-slate-800">
+                    <h2 class="text-3xl font-bold mb-3 text-slate-100">Lo que construimos en Page113</h2>
+                    <p class="text-slate-400 mb-12">Soluciones web pensadas para tu negocio, sin complicaciones
+                        técnicas.</p>
 
-            <!-- DOS CAMINOS -->
-            <div class="px-6 md:px-10 py-16 border-t border-slate-800">
-                <div class="max-w-4xl mx-auto text-center">
-                    <p class="text-esmeralda font-bold uppercase tracking-widest mb-3">¿Dónde estás hoy?</p>
-                    <h2 class="text-2xl md:text-3xl font-bold mb-10 text-slate-100">Elige tu punto de partida</h2>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        <a href="#paquetes"
-                            class="block bg-slate-900 p-8 rounded-2xl border border-slate-800 hover:border-emerald-500/60 transition-all text-left">
-                            <div class="text-4xl mb-4" aria-hidden="true">🌱</div>
-                            <h3 class="text-xl font-bold text-slate-100 mb-3">Estoy empezando</h3>
-                            <p class="text-slate-400 text-sm mb-4">Quiero mi primera presencia digital para que me
-                                encuentren y me contacten.</p>
-                            <span class="text-emerald-400 font-semibold text-sm">Ver paquete inicial →</span>
-                        </a>
-                        <a href="#contacto"
-                            class="enlace-vista block bg-slate-900 p-8 rounded-2xl border border-slate-800 hover:border-emerald-500/60 transition-all text-left">
-                            <div class="text-4xl mb-4" aria-hidden="true">🚀</div>
-                            <h3 class="text-xl font-bold text-slate-100 mb-3">Ya tengo negocio</h3>
-                            <p class="text-slate-400 text-sm mb-4">Quiero profesionalizar mi presencia y captar más
-                                clientes con una web clara.</p>
-                            <span class="text-emerald-400 font-semibold text-sm">Mejorar mi web →</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- LO QUE CONSTRUIMOS -->
-            <div
-                class="bg-slate-900 rounded-xl text-center px-6 md:px-10 py-16 mx-6 md:mx-10 my-16 shadow-sm border border-slate-800">
-                <h2 class="text-3xl font-bold mb-3 text-slate-100">Lo que construimos en Page113</h2>
-                <p class="text-slate-400 mb-12">Soluciones web pensadas para tu negocio, sin complicaciones técnicas.
-                </p>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
-                    <div
-                        class="bg-slate-950 p-8 rounded-xl border border-slate-800 transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-emerald-500/50">
-                        <span class="text-4xl block mb-4" aria-hidden="true">💻</span>
-                        <h3 class="font-bold text-xl mb-3 text-slate-100">Desarrollo Web</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Páginas web pensadas para que tus clientes
-                            te encuentren y te contacten, sin enredos técnicos.</p>
-                    </div>
-
-                    <div
-                        class="bg-slate-950 p-8 rounded-xl border border-slate-800 transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-emerald-500/50">
-                        <span class="text-4xl block mb-4" aria-hidden="true">⚡</span>
-                        <h3 class="font-bold text-xl mb-3 text-slate-100">Diseño claro</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Interfaces simples y directas, enfocadas en
-                            que tu cliente compre o te contacte sin distracciones.</p>
-                    </div>
-
-                    <div
-                        class="bg-slate-950 p-8 rounded-xl border border-slate-800 transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-emerald-500/50">
-                        <span class="text-4xl block mb-4" aria-hidden="true">🚀</span>
-                        <h3 class="font-bold text-xl mb-3 text-slate-100">Publicación y hosting</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Publicamos tu sitio y te explicamos cómo
-                            mantenerlo activo sin complicaciones.</p>
-                    </div>
-
-                    <div
-                        class="bg-slate-950 p-8 rounded-xl border border-slate-800 transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-emerald-500/50">
+                    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
                         <div
-                            class="w-10 h-10 bg-emerald-500/10 text-emerald-400 rounded-lg flex items-center justify-center mb-4 mx-auto">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                aria-hidden="true">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
-                            </svg>
+                            class="bg-slate-950 p-8 rounded-xl border border-slate-800 transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-emerald-500/50">
+                            <span class="text-4xl block mb-4" aria-hidden="true">💻</span>
+                            <h3 class="font-bold text-xl mb-3 text-slate-100">Desarrollo Web</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Páginas web pensadas para que tus
+                                clientes te encuentren y te contacten, sin enredos técnicos.</p>
                         </div>
-                        <h3 class="font-bold text-xl mb-3 text-slate-100">Soporte Post-Entrega</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Acompañamiento real después de la entrega:
-                            capacitación básica, soporte por tiempo definido y opción de mantenimiento mensual.</p>
-                    </div>
-                </div>
 
-                <p class="text-sm text-slate-400 mt-10 max-w-2xl mx-auto">
-                    <strong class="text-slate-100">Transparencia en pago y soporte:</strong> trabajamos con
-                    <strong class="text-emerald-400">50% al inicio y 50% al finalizar</strong>. Incluye capacitación
-                    básica para actualizar tu contenido y opción de mantenimiento mensual.
-                </p>
-            </div>
-
-            <!-- HERRAMIENTAS (movido abajo, título suave, sin jerga pesada al frente) -->
-            <div class="pb-12 w-full max-w-4xl mx-auto border-t border-slate-800 text-center px-6 pt-8">
-                <p class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-4">Herramientas que usamos</p>
-                <ul class="flex flex-wrap justify-center items-center gap-3 list-none p-0 m-0">
-                    <li
-                        class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
-                        HTML5</li>
-                    <li
-                        class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
-                        Tailwind CSS</li>
-                    <li
-                        class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
-                        JavaScript</li>
-                    <li
-                        class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
-                        TypeScript</li>
-                    <li
-                        class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
-                        Python</li>
-                    <li
-                        class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
-                        SQL</li>
-                </ul>
-                <p class="text-[11px] text-slate-500 mt-4">Y otras herramientas para proyectos especializados
-                    (C++, Godot Engine).</p>
-            </div>
-        </section>
-
-        <!-- CÓMO TRABAJAMOS -->
-        <section id="como-trabajamos" class="px-6 md:px-10 py-20 bg-slate-950">
-            <div class="max-w-5xl mx-auto text-center">
-                <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Cómo trabajamos</p>
-                <h2 class="text-3xl md:text-4xl font-bold mb-12 text-slate-100">Un proceso claro para que no te quedes
-                    con dudas</h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="bg-slate-900 p-8 rounded-xl border border-slate-800 transition-all duration-300 hover:border-esmeralda hover:-translate-y-1 cursor-pointer">
                         <div
-                            class="w-12 h-12 rounded-full bg-esmeralda text-slate-950 flex items-center justify-center font-bold text-xl mx-auto mb-5">
-                            1</div>
-                        <h3 class="font-bold text-xl mb-3 text-slate-100">Diagnóstico</h3>
-                        <p class="text-slate-400 leading-relaxed">Analizamos tu negocio, objetivos y propuesta para
-                            definir la estrategia digital correcta.</p>
-                    </div>
+                            class="bg-slate-950 p-8 rounded-xl border border-slate-800 transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-emerald-500/50">
+                            <span class="text-4xl block mb-4" aria-hidden="true">⚡</span>
+                            <h3 class="font-bold text-xl mb-3 text-slate-100">Diseño claro</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Interfaces simples y directas, enfocadas
+                                en que tu cliente compre o te contacte sin distracciones.</p>
+                        </div>
 
-                    <div class="bg-slate-900 p-8 rounded-xl border border-slate-800 transition-all duration-300 hover:border-esmeralda hover:-translate-y-1 cursor-pointer">
                         <div
-                            class="w-12 h-12 rounded-full bg-esmeralda text-slate-950 flex items-center justify-center font-bold text-xl mx-auto mb-5">
-                            2</div>
-                        <h3 class="font-bold text-xl mb-3 text-slate-100">Desarrollo</h3>
-                        <p class="text-slate-400 leading-relaxed">Diseñamos y programamos una web clara, moderna y
-                            funcional para tu marca.</p>
-                    </div>
+                            class="bg-slate-950 p-8 rounded-xl border border-slate-800 transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-emerald-500/50">
+                            <span class="text-4xl block mb-4" aria-hidden="true">🚀</span>
+                            <h3 class="font-bold text-xl mb-3 text-slate-100">Publicación y hosting</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Publicamos tu sitio y te explicamos cómo
+                                mantenerlo activo sin complicaciones.</p>
+                        </div>
 
-                    <div class="bg-slate-900 p-8 rounded-xl border border-slate-800 transition-all duration-300 hover:border-esmeralda hover:-translate-y-1 cursor-pointer">
                         <div
-                            class="w-12 h-12 rounded-full bg-esmeralda text-slate-950 flex items-center justify-center font-bold text-xl mx-auto mb-5">
-                            3</div>
-                        <h3 class="font-bold text-xl mb-3 text-slate-100">Entrega y Soporte</h3>
-                        <p class="text-slate-400 leading-relaxed">Te entregamos tu proyecto listo y te acompañamos
-                            después para que sigas tranquilo.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SERVICIOS (lenguaje suavizado, sin jerga) -->
-        <section id="servicios" class="caja-animada py-20 bg-slate-950">
-            <div class="w-full max-w-6xl mx-auto px-4">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl md:text-5xl font-extrabold text-slate-100 mb-4">Nuestros Servicios</h2>
-                    <p class="text-lg text-slate-400 max-w-2xl mx-auto">Soluciones web claras, pensadas para tu
-                        negocio y sin complicaciones técnicas.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div
-                        class="bg-slate-900 p-8 rounded-3xl shadow-lg border border-slate-800 hover:-translate-y-2 hover:shadow-2xl hover:border-emerald-500/50 transition-all duration-300">
-                        <div
-                            class="w-16 h-16 bg-esmeralda/10 text-esmeralda rounded-2xl flex items-center justify-center mb-6">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                aria-hidden="true">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-100 mb-3">Desarrollo Web</h3>
-                        <p class="text-slate-400 leading-relaxed mb-6">Sitios web rápidos, adaptables a móvil y con
-                            estructura clara para que tu mensaje llegue sin barreras.</p>
-                    </div>
-
-                    <div
-                        class="bg-slate-900 p-8 rounded-3xl shadow-lg border border-slate-800 hover:-translate-y-2 hover:shadow-2xl hover:border-emerald-500/50 transition-all duration-300">
-                        <div
-                            class="w-16 h-16 bg-slate-800 text-slate-300 rounded-2xl flex items-center justify-center mb-6">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                aria-hidden="true">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-100 mb-3">Automatizaciones simples</h3>
-                        <p class="text-slate-400 leading-relaxed mb-6">Pequeños sistemas que ordenan tareas repetitivas
-                            de tu negocio y te ahorran tiempo cada semana.</p>
-                    </div>
-
-                    <div
-                        class="bg-slate-900 p-8 rounded-3xl shadow-lg border border-slate-800 hover:-translate-y-2 hover:shadow-2xl hover:border-emerald-500/50 transition-all duration-300">
-                        <div
-                            class="w-16 h-16 bg-esmeralda/10 text-esmeralda rounded-2xl flex items-center justify-center mb-6">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                aria-hidden="true">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-100 mb-3">Webs rápidas</h3>
-                        <p class="text-slate-400 leading-relaxed mb-6">Optimizamos tu sitio para que cargue rápido y no
-                            pierdas visitas por lentitud.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Caja de ideas rápidas -->
-            <div
-                class="max-w-2xl mx-auto my-16 bg-slate-900 border border-slate-800 p-8 rounded-2xl text-left shadow-lg mx-4 md:mx-auto">
-                <h3 class="text-xl font-bold text-white mb-2">¿Tienes una idea en mente?</h3>
-                <p class="text-slate-400 text-sm mb-4">Cuéntanos brevemente qué necesitas y te conectamos de inmediato
-                    por WhatsApp.</p>
-                <div class="flex flex-col sm:flex-row gap-3">
-                    <label for="idea-cliente" class="sr-only">Describe tu idea</label>
-                    <input type="text" id="idea-cliente" placeholder="Ej: Necesito una web para mi negocio..."
-                        class="flex-1 bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500">
-                    <button type="button" id="boton-enviar-idea"
-                        class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3 rounded-xl text-sm transition-all">Enviar
-                        idea</button>
-                </div>
-            </div>
-
-            <div class="pb-20 text-center px-6 mt-10">
-                <p class="mb-4 text-slate-400">¿No estás seguro de cómo se verá? Revisa nuestro portafolio.</p>
-                <a href="#portafolio"
-                    class="enlace-vista inline-block bg-slate-800 text-slate-100 px-8 py-3 rounded font-bold transition-colors duration-300 hover:bg-esmeralda hover:text-slate-950">Ver
-                    portafolio</a>
-            </div>
-        </section>
-
-        <!-- PAQUETES / PRECIOS ORIENTATIVOS -->
-        <section id="paquetes" class="px-6 md:px-10 py-20 bg-slate-950 border-t border-slate-800">
-            <div class="max-w-5xl mx-auto">
-                <div class="text-center mb-16">
-                    <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Precios claros</p>
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-100">Paquetes orientativos</h2>
-                    <p class="text-slate-400 max-w-2xl mx-auto">Rangos de referencia según el alcance. Te damos una
-                        cotización exacta después de conocer tu proyecto.</p>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Presencia inicial -->
-                    <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col">
-                        <h3 class="text-xl font-bold text-slate-100 mb-1">Presencia inicial</h3>
-                        <p class="text-3xl font-extrabold text-esmeralda mb-1">desde $100</p>
-                        <p class="text-sm text-slate-500 mb-6">Ideal si estás empezando</p>
-                        <ul class="space-y-2 text-sm text-slate-400 mb-6 flex-1 list-none p-0">
-                            <li>✓ Landing de 1 página</li>
-                            <li>✓ Botón de WhatsApp y formulario</li>
-                            <li>✓ Optimización móvil y SEO básico</li>
-                            <li>✓ Hosting y dominio configurados</li>
-                            <li>✓ Entrega en 1–2 semanas</li>
-                        </ul>
-                        <p class="text-xs text-slate-500 mb-4">No incluye: catálogo extenso, tienda virtual ni
-                            funciones a medida.</p>
-                        <a href="#contacto"
-                            class="enlace-vista block text-center bg-slate-800 hover:bg-esmeralda hover:text-slate-950 text-slate-100 font-bold py-3 rounded-xl transition-colors">Empezar
-                            aquí</a>
-                    </div>
-                    <!-- Web de negocio -->
-                    <div class="bg-slate-900 p-8 rounded-2xl border-2 border-emerald-500/50 flex flex-col relative">
-                        <span
-                            class="absolute -top-3 left-1/2 -translate-x-1/2 bg-emerald-500 text-slate-950 text-xs font-bold px-3 py-1 rounded-full">Más
-                            pedido</span>
-                        <h3 class="text-xl font-bold text-slate-100 mb-1">Web de negocio</h3>
-                        <p class="text-3xl font-extrabold text-esmeralda mb-1">desde $200</p>
-                        <p class="text-sm text-slate-500 mb-6">Para negocios en marcha</p>
-                        <ul class="space-y-2 text-sm text-slate-400 mb-6 flex-1 list-none p-0">
-                            <li>✓ 3–5 secciones</li>
-                            <li>✓ Catálogo de servicios o productos</li>
-                            <li>✓ SEO básico y formulario de contacto</li>
-                            <li>✓ Integración con WhatsApp</li>
-                            <li>✓ Entrega en 2–3 semanas</li>
-                        </ul>
-                        <p class="text-xs text-slate-500 mb-4">No incluye: tienda con pagos en línea ni sistemas
-                            internos a medida.</p>
-                        <a href="#contacto"
-                            class="enlace-vista block text-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3 rounded-xl transition-colors">Cotizar
-                            esta opción</a>
-                    </div>
-                    <!-- A medida -->
-                    <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col">
-                        <h3 class="text-xl font-bold text-slate-100 mb-1">A medida</h3>
-                        <p class="text-3xl font-extrabold text-esmeralda mb-1">Cotización</p>
-                        <p class="text-sm text-slate-500 mb-6">Para proyectos especiales</p>
-                        <ul class="space-y-2 text-sm text-slate-400 mb-6 flex-1 list-none p-0">
-                            <li>✓ Funcionalidades específicas</li>
-                            <li>✓ Integraciones con otros sistemas</li>
-                            <li>✓ Automatizaciones y paneles</li>
-                            <li>✓ Plazos según alcance</li>
-                        </ul>
-                        <p class="text-xs text-slate-500 mb-4">Te cotizamos según lo que necesites, sin sorpresas.</p>
-                        <a href="#contacto"
-                            class="enlace-vista block text-center bg-slate-800 hover:bg-esmeralda hover:text-slate-950 text-slate-100 font-bold py-3 rounded-xl transition-colors">Conversar</a>
-                    </div>
-                </div>
-                <p class="text-center text-sm text-slate-500 mt-10 max-w-xl mx-auto">Todos los paquetes incluyen
-                    <strong class="text-slate-300">50% al inicio y 50% al finalizar</strong>, capacitación básica para
-                    actualizar contenido y soporte post-entrega. Los rangos son orientativos: el precio final depende
-                    del alcance.</p>
-            </div>
-        </section>
-
-        <!-- TESTIMONIOS / CASOS -->
-        <section id="testimonios" class="px-6 md:px-10 py-20 bg-slate-900/50 border-t border-slate-800">
-            <div class="max-w-5xl mx-auto">
-                <div class="text-center mb-16">
-                    <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Casos reales</p>
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-100">Resultados de nuestros proyectos</h2>
-                    <p class="text-slate-400 max-w-2xl mx-auto">No inventamos testimonios: describimos con honestidad
-                        qué necesitaba cada negocio y qué logramos entregar.</p>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <article class="bg-slate-900 p-6 rounded-xl border border-slate-800 flex flex-col">
-                        <h3 class="font-bold text-slate-100 mb-2">Abg. Martha Solano</h3>
-                        <p class="text-xs text-slate-500 mb-4">Sitio jurídico · abgmarthasolano.com</p>
-                        <p class="text-sm text-slate-400 flex-1"><strong class="text-slate-200">Antes:</strong> sus
-                            servicios se explicaban de boca en boca y perdía consultas de personas que la buscaban en
-                            Google.</p>
-                        <p class="text-sm text-slate-400 flex-1 mt-2"><strong class="text-slate-200">Hoy:</strong>
-                            cuenta con un sitio claro, en producción, con formulario y WhatsApp para recibir consultas
-                            a distancia.</p>
-                        <a href="https://abgmarthasolano.com" target="_blank" rel="noopener noreferrer"
-                            class="text-emerald-400 text-sm font-semibold mt-4 hover:text-emerald-300">Ver el sitio
-                            →</a>
-                    </article>
-                    <article class="bg-slate-900 p-6 rounded-xl border border-slate-800 flex flex-col">
-                        <h3 class="font-bold text-slate-100 mb-2">KAVOD Auto Detailing</h3>
-                        <p class="text-xs text-slate-500 mb-4">Detailing móvil · En desarrollo</p>
-                        <p class="text-sm text-slate-400 flex-1"><strong class="text-slate-200">Antes:</strong>
-                            dependían de redes y recomendaciones para que los clientes cotizaran sus servicios.</p>
-                        <p class="text-sm text-slate-400 flex-1 mt-2"><strong class="text-slate-200">En
-                                proceso:</strong> estamos construyendo una plataforma con catálogo de servicios y
-                            formulario de cotización.</p>
-                        <span class="text-slate-500 text-sm font-semibold mt-4">En desarrollo activo</span>
-                    </article>
-                    <article
-                        class="bg-slate-900 p-6 rounded-xl border-2 border-dashed border-emerald-500/30 flex flex-col items-center justify-center text-center">
-                        <p class="text-3xl mb-3" aria-hidden="true">🌱</p>
-                        <h3 class="font-bold text-slate-100 mb-2">Tu negocio aquí</h3>
-                        <p class="text-sm text-slate-400 mb-4">Este espacio está reservado para tu proyecto. Cuéntanos
-                            qué necesitas y te mostramos cómo podría verse.</p>
-                        <a href="#contacto"
-                            class="enlace-vista text-emerald-400 text-sm font-semibold hover:text-emerald-300">Quiero
-                            ser el próximo caso →</a>
-                    </article>
-                </div>
-                <p class="text-center text-xs text-slate-500 mt-10 max-w-xl mx-auto">Los comentarios de clientes se
-                    publican solo con autorización. Mientras no haya testimonios formales, mostramos casos reales con
-                    su permiso.</p>
-            </div>
-        </section>
-
-        <!-- FAQ -->
-        <section id="faq" class="px-6 md:px-10 py-20 bg-slate-950 border-t border-slate-800">
-            <div class="max-w-3xl mx-auto">
-                <div class="text-center mb-12">
-                    <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Dudas frecuentes</p>
-                    <h2 class="text-3xl md:text-4xl font-bold text-slate-100">Preguntas que nos hacen seguido</h2>
-                </div>
-                <div class="space-y-3">
-                    <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
-                        <summary
-                            class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
-                            ¿Cuánto cuesta una página web?
-                            <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
-                        </summary>
-                        <p class="text-slate-400 text-sm mt-3">Depende del alcance. Trabajamos con rangos orientativos:
-                            desde $100 para una landing inicial, desde $200 para una web de negocio, y cotización a
-                            medida para proyectos más complejos. El precio exacto se define después de conocer tu caso.
-                        </p>
-                    </details>
-                    <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
-                        <summary
-                            class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
-                            ¿Cuánto tiempo tarda mi web?
-                            <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
-                        </summary>
-                        <p class="text-slate-400 text-sm mt-3">Proyectos sencillos (landing) entre 1 y 2 semanas. Webs
-                            de negocio entre 2 y 3 semanas. Proyectos a medida según alcance. Te damos una fecha
-                            estimada desde el inicio.</p>
-                    </details>
-                    <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
-                        <summary
-                            class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
-                            ¿Cómo se paga?
-                            <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
-                        </summary>
-                        <p class="text-slate-400 text-sm mt-3">50% al inicio del proyecto y 50% al finalizar y aprobar
-                            la entrega. Sin cobros ocultos ni sorpresas.</p>
-                    </details>
-                    <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
-                        <summary
-                            class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
-                            ¿Qué pasa después de la entrega?
-                            <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
-                        </summary>
-                        <p class="text-slate-400 text-sm mt-3">Incluye capacitación básica para que actualices textos e
-                            imágenes, soporte por un tiempo definido y opción de mantenimiento mensual si lo necesitas.
-                            No te dejamos solo después de cobrar.</p>
-                    </details>
-                    <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
-                        <summary
-                            class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
-                            ¿La web queda a mi nombre?
-                            <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
-                        </summary>
-                        <p class="text-slate-400 text-sm mt-3">Sí. El dominio y el hosting quedan a tu nombre. Tú eres
-                            el dueño de tu sitio, no dependes de nosotros para mantenerlo.</p>
-                    </details>
-                    <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
-                        <summary
-                            class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
-                            No sé nada de tecnología, ¿es un problema?
-                            <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
-                        </summary>
-                        <p class="text-slate-400 text-sm mt-3">Para nada. Hablamos en palabras simples y te explicamos
-                            cada paso. Tú te enfocas en tu negocio, nosotros en lo técnico.</p>
-                    </details>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- ================= VISTA: PORTAFOLIO (reformateado como casos) ================= -->
-    <main id="vista-portafolio" class="vista hidden">
-        <section id="portafolio" class="caja-animada px-6 md:px-10 py-20 text-center bg-slate-950">
-            <h2 class="text-3xl font-bold mb-4 text-slate-100">Nuestro trabajo</h2>
-            <p class="text-slate-400 mb-12 max-w-2xl mx-auto">Cada proyecto cuenta qué necesitaba el negocio, qué se
-                construyó y qué se entregó. Sin humo, sin promesas vacías.</p>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Proyecto 1: Abg. Martha Solano -->
-                <article
-                    class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
-                    <div class="flex items-center justify-between w-full gap-2 mb-4">
-                        <p class="font-bold text-slate-100 text-left">abgmarthasolano.com</p>
-                        <span
-                            class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 shrink-0">
-                            Completado
-                        </span>
-                    </div>
-                    <div class="mockup-browser w-full mb-6">
-                        <div class="mockup-bar" aria-hidden="true">
-                            <span class="mockup-dot bg-red-400"></span>
-                            <span class="mockup-dot bg-yellow-400"></span>
-                            <span class="mockup-dot bg-green-400"></span>
-                        </div>
-                        <div class="bg-slate-800 p-4 flex flex-col items-center justify-center h-[150px] gap-2">
-                            <img src="img/logo-ms.png" alt="Abg. Martha Solano" width="220" height="90" loading="lazy"
-                                decoding="async" class="max-h-[80px] w-auto object-contain">
-                            <span class="text-xs text-slate-300 font-semibold">Abg. Martha Solano</span>
-                        </div>
-                    </div>
-                    <dl class="text-sm text-slate-400 mb-6 text-left w-full space-y-2">
-                        <div>
-                            <dt class="font-semibold text-slate-200">Necesitaba</dt>
-                            <dd>Una web clara para explicar sus servicios jurídicos y recibir consultas a distancia.
-                            </dd>
-                        </div>
-                        <div>
-                            <dt class="font-semibold text-slate-200">Se construyó</dt>
-                            <dd>Un sitio con secciones de servicios, formulario de contacto y WhatsApp, optimizado para
-                                móviles.</dd>
-                        </div>
-                        <div>
-                            <dt class="font-semibold text-slate-200">Entregado</dt>
-                            <dd>Sitio en producción con capacitación básica para actualizar contenidos.</dd>
-                        </div>
-                    </dl>
-                    <a href="https://abgmarthasolano.com" target="_blank" rel="noopener noreferrer"
-                        class="w-full mt-auto border-2 border-slate-700 text-slate-300 py-2 rounded font-bold transition-colors duration-300 hover:bg-esmeralda hover:border-esmeralda hover:text-slate-950">
-                        Visitar sitio
-                    </a>
-                </article>
-
-                <!-- Proyecto 2: KAVOD Auto Detailing -->
-                <article
-                    class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
-                    <div class="flex items-center justify-between w-full gap-2 mb-4">
-                        <p class="font-bold text-slate-100 text-left">kavodautodetailing.com</p>
-                        <span
-                            class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 shrink-0">
-                            En desarrollo
-                        </span>
-                    </div>
-                    <div class="mockup-browser w-full mb-6">
-                        <div class="mockup-bar" aria-hidden="true">
-                            <span class="mockup-dot bg-red-400"></span>
-                            <span class="mockup-dot bg-yellow-400"></span>
-                            <span class="mockup-dot bg-green-400"></span>
-                        </div>
-                        <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-esmeralda/10 p-4">
+                            class="bg-slate-950 p-8 rounded-xl border border-slate-800 transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-emerald-500/50">
                             <div
-                                class="h-[150px] rounded-xl bg-slate-900/90 border border-dashed border-esmeralda/40 flex flex-col items-center justify-center px-3 text-center">
-                                <span class="text-base font-extrabold tracking-widest text-slate-100">KAVOD</span>
-                                <span class="text-[11px] uppercase tracking-widest text-slate-400 mt-1">Mobile Auto
-                                    Detailing · Miami-Dade</span>
+                                class="w-10 h-10 bg-emerald-500/10 text-emerald-400 rounded-lg flex items-center justify-center mb-4 mx-auto">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+                                </svg>
+                            </div>
+                            <h3 class="font-bold text-xl mb-3 text-slate-100">Soporte Post-Entrega</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Acompañamiento real después de la
+                                entrega: capacitación básica, soporte por tiempo definido y opción de mantenimiento
+                                mensual.</p>
+                        </div>
+                    </div>
+
+                    <p class="text-sm text-slate-400 mt-10 max-w-2xl mx-auto">
+                        <strong class="text-slate-100">Transparencia en pago y soporte:</strong> trabajamos con
+                        <strong class="text-emerald-400">50% al inicio y 50% al finalizar</strong>. Incluye
+                        capacitación básica para actualizar tu contenido y opción de mantenimiento mensual.
+                    </p>
+                </div>
+
+                <!-- HERRAMIENTAS -->
+                <div class="pb-12 w-full max-w-4xl mx-auto border-t border-slate-800 text-center px-6 pt-8">
+                    <p class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-4">Herramientas que usamos
+                    </p>
+                    <ul class="flex flex-wrap justify-center items-center gap-3 list-none p-0 m-0">
+                        <li
+                            class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
+                            HTML5</li>
+                        <li
+                            class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
+                            Tailwind CSS</li>
+                        <li
+                            class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
+                            JavaScript</li>
+                        <li
+                            class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
+                            TypeScript</li>
+                        <li
+                            class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
+                            Python</li>
+                        <li
+                            class="px-4 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-semibold text-slate-300 transition-all duration-300 hover:border-esmeralda hover:text-esmeralda hover:-translate-y-0.5 cursor-pointer">
+                            SQL</li>
+                    </ul>
+                    <p class="text-[11px] text-slate-500 mt-4">Y otras herramientas para proyectos especializados
+                        (C++, Godot Engine).</p>
+                </div>
+            </section>
+
+            <!-- CÓMO TRABAJAMOS -->
+            <section id="como-trabajamos" class="px-6 md:px-10 py-20 bg-slate-950">
+                <div class="max-w-5xl mx-auto text-center">
+                    <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Cómo trabajamos</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-12 text-slate-100">Un proceso claro para que no te
+                        quedes con dudas</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div
+                            class="bg-slate-900 p-8 rounded-xl border border-slate-800 transition-all duration-300 hover:border-esmeralda hover:-translate-y-1 cursor-pointer">
+                            <div
+                                class="w-12 h-12 rounded-full bg-esmeralda text-slate-950 flex items-center justify-center font-bold text-xl mx-auto mb-5">
+                                1</div>
+                            <h3 class="font-bold text-xl mb-3 text-slate-100">Diagnóstico</h3>
+                            <p class="text-slate-400 leading-relaxed">Analizamos tu negocio, objetivos y propuesta para
+                                definir la estrategia digital correcta.</p>
+                        </div>
+
+                        <div
+                            class="bg-slate-900 p-8 rounded-xl border border-slate-800 transition-all duration-300 hover:border-esmeralda hover:-translate-y-1 cursor-pointer">
+                            <div
+                                class="w-12 h-12 rounded-full bg-esmeralda text-slate-950 flex items-center justify-center font-bold text-xl mx-auto mb-5">
+                                2</div>
+                            <h3 class="font-bold text-xl mb-3 text-slate-100">Desarrollo</h3>
+                            <p class="text-slate-400 leading-relaxed">Diseñamos y programamos una web clara, moderna y
+                                funcional para tu marca.</p>
+                        </div>
+
+                        <div
+                            class="bg-slate-900 p-8 rounded-xl border border-slate-800 transition-all duration-300 hover:border-esmeralda hover:-translate-y-1 cursor-pointer">
+                            <div
+                                class="w-12 h-12 rounded-full bg-esmeralda text-slate-950 flex items-center justify-center font-bold text-xl mx-auto mb-5">
+                                3</div>
+                            <h3 class="font-bold text-xl mb-3 text-slate-100">Entrega y Soporte</h3>
+                            <p class="text-slate-400 leading-relaxed">Te entregamos tu proyecto listo y te acompañamos
+                                después para que sigas tranquilo.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SERVICIOS -->
+            <section id="servicios" class="caja-animada py-20 bg-slate-950">
+                <div class="w-full max-w-6xl mx-auto px-4">
+                    <div class="text-center mb-16">
+                        <h2 class="text-4xl md:text-5xl font-extrabold text-slate-100 mb-4">Nuestros Servicios</h2>
+                        <p class="text-lg text-slate-400 max-w-2xl mx-auto">Soluciones web claras, pensadas para tu
+                            negocio y sin complicaciones técnicas.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div
+                            class="bg-slate-900 p-8 rounded-3xl shadow-lg border border-slate-800 hover:-translate-y-2 hover:shadow-2xl hover:border-emerald-500/50 transition-all duration-300">
+                            <div
+                                class="w-16 h-16 bg-esmeralda/10 text-esmeralda rounded-2xl flex items-center justify-center mb-6">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-slate-100 mb-3">Desarrollo Web</h3>
+                            <p class="text-slate-400 leading-relaxed mb-6">Sitios web rápidos, adaptables a móvil y con
+                                estructura clara para que tu mensaje llegue sin barreras.</p>
+                        </div>
+
+                        <div
+                            class="bg-slate-900 p-8 rounded-3xl shadow-lg border border-slate-800 hover:-translate-y-2 hover:shadow-2xl hover:border-emerald-500/50 transition-all duration-300">
+                            <div
+                                class="w-16 h-16 bg-slate-800 text-slate-300 rounded-2xl flex items-center justify-center mb-6">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-slate-100 mb-3">Automatizaciones simples</h3>
+                            <p class="text-slate-400 leading-relaxed mb-6">Pequeños sistemas que ordenan tareas
+                                repetitivas de tu negocio y te ahorran tiempo cada semana.</p>
+                        </div>
+
+                        <div
+                            class="bg-slate-900 p-8 rounded-3xl shadow-lg border border-slate-800 hover:-translate-y-2 hover:shadow-2xl hover:border-emerald-500/50 transition-all duration-300">
+                            <div
+                                class="w-16 h-16 bg-esmeralda/10 text-esmeralda rounded-2xl flex items-center justify-center mb-6">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-slate-100 mb-3">Webs rápidas</h3>
+                            <p class="text-slate-400 leading-relaxed mb-6">Optimizamos tu sitio para que cargue rápido
+                                y no pierdas visitas por lentitud.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caja de ideas rápidas (FIX: quitado mx-auto redundante; solo mx-4 md:mx-auto) -->
+                <div
+                    class="max-w-2xl my-16 bg-slate-900 border border-slate-800 p-8 rounded-2xl text-left shadow-lg mx-4 md:mx-auto">
+                    <h3 class="text-xl font-bold text-white mb-2">¿Tienes una idea en mente?</h3>
+                    <p class="text-slate-400 text-sm mb-4">Cuéntanos brevemente qué necesitas y te conectamos de
+                        inmediato por WhatsApp.</p>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <label for="idea-cliente" class="sr-only">Describe tu idea</label>
+                        <input type="text" id="idea-cliente" placeholder="Ej: Necesito una web para mi negocio..."
+                            class="flex-1 bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500">
+                        <button type="button" id="boton-enviar-idea"
+                            class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3 rounded-xl text-sm transition-all">Enviar
+                            idea</button>
+                    </div>
+                </div>
+
+                <div class="pb-20 text-center px-6 mt-10">
+                    <p class="mb-4 text-slate-400">¿No estás seguro de cómo se verá? Revisa nuestro portafolio.</p>
+                    <a href="#portafolio"
+                        class="enlace-vista inline-block bg-slate-800 text-slate-100 px-8 py-3 rounded font-bold transition-colors duration-300 hover:bg-esmeralda hover:text-slate-950">Ver
+                        portafolio</a>
+                </div>
+            </section>
+
+            <!-- PAQUETES / PRECIOS ORIENTATIVOS -->
+            <section id="paquetes" class="px-6 md:px-10 py-20 bg-slate-950 border-t border-slate-800">
+                <div class="max-w-5xl mx-auto">
+                    <div class="text-center mb-16">
+                        <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Precios claros</p>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-100">Paquetes orientativos</h2>
+                        <p class="text-slate-400 max-w-2xl mx-auto">Rangos de referencia según el alcance. Te damos una
+                            cotización exacta después de conocer tu proyecto.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Presencia inicial -->
+                        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col">
+                            <h3 class="text-xl font-bold text-slate-100 mb-1">Presencia inicial</h3>
+                            <p class="text-3xl font-extrabold text-esmeralda mb-1">desde $100</p>
+                            <p class="text-sm text-slate-500 mb-6">Ideal si estás empezando</p>
+                            <ul class="space-y-2 text-sm text-slate-400 mb-6 flex-1 list-none p-0">
+                                <li>✓ Landing de 1 página</li>
+                                <li>✓ Botón de WhatsApp y formulario</li>
+                                <li>✓ Optimización móvil y SEO básico</li>
+                                <li>✓ Hosting y dominio configurados</li>
+                                <li>✓ Entrega en 1–2 semanas</li>
+                            </ul>
+                            <p class="text-xs text-slate-500 mb-4">No incluye: catálogo extenso, tienda virtual ni
+                                funciones a medida.</p>
+                            <a href="#contacto"
+                                class="enlace-vista block text-center bg-slate-800 hover:bg-esmeralda hover:text-slate-950 text-slate-100 font-bold py-3 rounded-xl transition-colors">Empezar
+                                aquí</a>
+                        </div>
+                        <!-- Web de negocio -->
+                        <div class="bg-slate-900 p-8 rounded-2xl border-2 border-emerald-500/50 flex flex-col relative">
+                            <span
+                                class="absolute -top-3 left-1/2 -translate-x-1/2 bg-emerald-500 text-slate-950 text-xs font-bold px-3 py-1 rounded-full">Más
+                                pedido</span>
+                            <h3 class="text-xl font-bold text-slate-100 mb-1">Web de negocio</h3>
+                            <p class="text-3xl font-extrabold text-esmeralda mb-1">desde $200</p>
+                            <p class="text-sm text-slate-500 mb-6">Para negocios en marcha</p>
+                            <ul class="space-y-2 text-sm text-slate-400 mb-6 flex-1 list-none p-0">
+                                <li>✓ 3–5 secciones</li>
+                                <li>✓ Catálogo de servicios o productos</li>
+                                <li>✓ SEO básico y formulario de contacto</li>
+                                <li>✓ Integración con WhatsApp</li>
+                                <li>✓ Entrega en 2–3 semanas</li>
+                            </ul>
+                            <p class="text-xs text-slate-500 mb-4">No incluye: tienda con pagos en línea ni sistemas
+                                internos a medida.</p>
+                            <a href="#contacto"
+                                class="enlace-vista block text-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3 rounded-xl transition-colors">Cotizar
+                                esta opción</a>
+                        </div>
+                        <!-- A medida -->
+                        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col">
+                            <h3 class="text-xl font-bold text-slate-100 mb-1">A medida</h3>
+                            <p class="text-3xl font-extrabold text-esmeralda mb-1">Cotización</p>
+                            <p class="text-sm text-slate-500 mb-6">Para proyectos especiales</p>
+                            <ul class="space-y-2 text-sm text-slate-400 mb-6 flex-1 list-none p-0">
+                                <li>✓ Funcionalidades específicas</li>
+                                <li>✓ Integraciones con otros sistemas</li>
+                                <li>✓ Automatizaciones y paneles</li>
+                                <li>✓ Plazos según alcance</li>
+                            </ul>
+                            <p class="text-xs text-slate-500 mb-4">Te cotizamos según lo que necesites, sin sorpresas.
+                            </p>
+                            <a href="#contacto"
+                                class="enlace-vista block text-center bg-slate-800 hover:bg-esmeralda hover:text-slate-950 text-slate-100 font-bold py-3 rounded-xl transition-colors">Conversar</a>
+                        </div>
+                    </div>
+                    <p class="text-center text-sm text-slate-500 mt-10 max-w-xl mx-auto">Todos los paquetes incluyen
+                        <strong class="text-slate-300">50% al inicio y 50% al finalizar</strong>, capacitación básica
+                        para actualizar contenido y soporte post-entrega. Los rangos son orientativos: el precio final
+                        depende del alcance.</p>
+                </div>
+            </section>
+
+            <!-- TESTIMONIOS / CASOS -->
+            <section id="testimonios" class="px-6 md:px-10 py-20 bg-slate-900/50 border-t border-slate-800">
+                <div class="max-w-5xl mx-auto">
+                    <div class="text-center mb-16">
+                        <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Casos reales</p>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-100">Resultados de nuestros proyectos
+                        </h2>
+                        <p class="text-slate-400 max-w-2xl mx-auto">No inventamos testimonios: describimos con
+                            honestidad qué necesitaba cada negocio y qué logramos entregar.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <article class="bg-slate-900 p-6 rounded-xl border border-slate-800 flex flex-col">
+                            <h3 class="font-bold text-slate-100 mb-2">Abg. Martha Solano</h3>
+                            <p class="text-xs text-slate-500 mb-4">Sitio jurídico · abgmarthasolano.com</p>
+                            <p class="text-sm text-slate-400 flex-1"><strong class="text-slate-200">Antes:</strong> sus
+                                servicios se explicaban de boca en boca y perdía consultas de personas que la buscaban
+                                en Google.</p>
+                            <p class="text-sm text-slate-400 flex-1 mt-2"><strong class="text-slate-200">Hoy:</strong>
+                                cuenta con un sitio claro, en producción, con formulario y WhatsApp para recibir
+                                consultas a distancia.</p>
+                            <a href="https://abgmarthasolano.com" target="_blank" rel="noopener noreferrer"
+                                class="text-emerald-400 text-sm font-semibold mt-4 hover:text-emerald-300">Ver el sitio
+                                →</a>
+                        </article>
+                        <article class="bg-slate-900 p-6 rounded-xl border border-slate-800 flex flex-col">
+                            <h3 class="font-bold text-slate-100 mb-2">KAVOD Auto Detailing</h3>
+                            <p class="text-xs text-slate-500 mb-4">Detailing móvil · En desarrollo</p>
+                            <p class="text-sm text-slate-400 flex-1"><strong class="text-slate-200">Antes:</strong>
+                                dependían de redes y recomendaciones para que los clientes cotizaran sus servicios.</p>
+                            <p class="text-sm text-slate-400 flex-1 mt-2"><strong class="text-slate-200">En
+                                    proceso:</strong> estamos construyendo una plataforma con catálogo de servicios y
+                                formulario de cotización.</p>
+                            <span class="text-slate-500 text-sm font-semibold mt-4">En desarrollo activo</span>
+                        </article>
+                        <article
+                            class="bg-slate-900 p-6 rounded-xl border-2 border-dashed border-emerald-500/30 flex flex-col items-center justify-center text-center">
+                            <p class="text-3xl mb-3" aria-hidden="true">🌱</p>
+                            <h3 class="font-bold text-slate-100 mb-2">Tu negocio aquí</h3>
+                            <p class="text-sm text-slate-400 mb-4">Este espacio está reservado para tu proyecto.
+                                Cuéntanos qué necesitas y te mostramos cómo podría verse.</p>
+                            <a href="#contacto"
+                                class="enlace-vista text-emerald-400 text-sm font-semibold hover:text-emerald-300">Quiero
+                                ser el próximo caso →</a>
+                        </article>
+                    </div>
+                    <p class="text-center text-xs text-slate-500 mt-10 max-w-xl mx-auto">Los comentarios de clientes se
+                        publican solo con autorización. Mientras no haya testimonios formales, mostramos casos reales
+                        con su permiso.</p>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section id="faq" class="px-6 md:px-10 py-20 bg-slate-950 border-t border-slate-800">
+                <div class="max-w-3xl mx-auto">
+                    <div class="text-center mb-12">
+                        <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Dudas frecuentes</p>
+                        <h2 class="text-3xl md:text-4xl font-bold text-slate-100">Preguntas que nos hacen seguido</h2>
+                    </div>
+                    <div class="space-y-3">
+                        <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
+                            <summary
+                                class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
+                                ¿Cuánto cuesta una página web?
+                                <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
+                            </summary>
+                            <p class="text-slate-400 text-sm mt-3">Depende del alcance. Trabajamos con rangos
+                                orientativos: desde $100 para una landing inicial, desde $200 para una web de negocio,
+                                y cotización a medida para proyectos más complejos. El precio exacto se define después
+                                de conocer tu caso.</p>
+                        </details>
+                        <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
+                            <summary
+                                class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
+                                ¿Cuánto tiempo tarda mi web?
+                                <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
+                            </summary>
+                            <p class="text-slate-400 text-sm mt-3">Proyectos sencillos (landing) entre 1 y 2 semanas.
+                                Webs de negocio entre 2 y 3 semanas. Proyectos a medida según alcance. Te damos una
+                                fecha estimada desde el inicio.</p>
+                        </details>
+                        <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
+                            <summary
+                                class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
+                                ¿Cómo se paga?
+                                <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
+                            </summary>
+                            <p class="text-slate-400 text-sm mt-3">50% al inicio del proyecto y 50% al finalizar y
+                                aprobar la entrega. Sin cobros ocultos ni sorpresas.</p>
+                        </details>
+                        <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
+                            <summary
+                                class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
+                                ¿Qué pasa después de la entrega?
+                                <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
+                            </summary>
+                            <p class="text-slate-400 text-sm mt-3">Incluye capacitación básica para que actualices
+                                textos e imágenes, soporte por un tiempo definido y opción de mantenimiento mensual si
+                                lo necesitas. No te dejamos solo después de cobrar.</p>
+                        </details>
+                        <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
+                            <summary
+                                class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
+                                ¿La web queda a mi nombre?
+                                <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
+                            </summary>
+                            <p class="text-slate-400 text-sm mt-3">Sí. El dominio y el hosting quedan a tu nombre. Tú
+                                eres el dueño de tu sitio, no dependes de nosotros para mantenerlo.</p>
+                        </details>
+                        <details class="bg-slate-900 border border-slate-800 rounded-xl px-6 py-4 group">
+                            <summary
+                                class="font-bold text-slate-100 cursor-pointer list-none flex justify-between items-center">
+                                No sé nada de tecnología, ¿es un problema?
+                                <span class="text-emerald-400 group-open:rotate-180 transition-transform">▾</span>
+                            </summary>
+                            <p class="text-slate-400 text-sm mt-3">Para nada. Hablamos en palabras simples y te
+                                explicamos cada paso. Tú te enfocas en tu negocio, nosotros en lo técnico.</p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= VISTA: PORTAFOLIO (FIX: <main> → <div>) ================= -->
+        <div id="vista-portafolio" class="vista hidden">
+            <section id="portafolio" class="caja-animada px-6 md:px-10 py-20 text-center bg-slate-950">
+                <h2 class="text-3xl font-bold mb-4 text-slate-100">Nuestro trabajo</h2>
+                <p class="text-slate-400 mb-12 max-w-2xl mx-auto">Cada proyecto cuenta qué necesitaba el negocio, qué
+                    se construyó y qué se entregó. Sin humo, sin promesas vacías.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Proyecto 1: Abg. Martha Solano -->
+                    <article
+                        class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
+                        <div class="flex items-center justify-between w-full gap-2 mb-4">
+                            <p class="font-bold text-slate-100 text-left">abgmarthasolano.com</p>
+                            <span
+                                class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 shrink-0">
+                                Completado
+                            </span>
+                        </div>
+                        <div class="mockup-browser w-full mb-6">
+                            <div class="mockup-bar" aria-hidden="true">
+                                <span class="mockup-dot bg-red-400"></span>
+                                <span class="mockup-dot bg-yellow-400"></span>
+                                <span class="mockup-dot bg-green-400"></span>
+                            </div>
+                            <div class="bg-slate-800 p-4 flex flex-col items-center justify-center h-[150px] gap-2">
+                                <img src="img/logo-ms.png" alt="Abg. Martha Solano" width="220" height="90"
+                                    loading="lazy" decoding="async" class="max-h-[80px] w-auto object-contain">
+                                <span class="text-xs text-slate-300 font-semibold">Abg. Martha Solano</span>
                             </div>
                         </div>
+                        <dl class="text-sm text-slate-400 mb-6 text-left w-full space-y-2">
+                            <div>
+                                <dt class="font-semibold text-slate-200">Necesitaba</dt>
+                                <dd>Una web clara para explicar sus servicios jurídicos y recibir consultas a
+                                    distancia.</dd>
+                            </div>
+                            <div>
+                                <dt class="font-semibold text-slate-200">Se construyó</dt>
+                                <dd>Un sitio con secciones de servicios, formulario de contacto y WhatsApp, optimizado
+                                    para móviles.</dd>
+                            </div>
+                            <div>
+                                <dt class="font-semibold text-slate-200">Entregado</dt>
+                                <dd>Sitio en producción con capacitación básica para actualizar contenidos.</dd>
+                            </div>
+                        </dl>
+                        <a href="https://abgmarthasolano.com" target="_blank" rel="noopener noreferrer"
+                            class="w-full mt-auto border-2 border-slate-700 text-slate-300 py-2 rounded font-bold transition-colors duration-300 hover:bg-esmeralda hover:border-esmeralda hover:text-slate-950">
+                            Visitar sitio
+                        </a>
+                    </article>
+
+                    <!-- Proyecto 2: KAVOD Auto Detailing -->
+                    <article
+                        class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
+                        <div class="flex items-center justify-between w-full gap-2 mb-4">
+                            <p class="font-bold text-slate-100 text-left">kavodautodetailing.com</p>
+                            <span
+                                class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 shrink-0">
+                                En desarrollo
+                            </span>
+                        </div>
+                        <div class="mockup-browser w-full mb-6">
+                            <div class="mockup-bar" aria-hidden="true">
+                                <span class="mockup-dot bg-red-400"></span>
+                                <span class="mockup-dot bg-yellow-400"></span>
+                                <span class="mockup-dot bg-green-400"></span>
+                            </div>
+                            <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-esmeralda/10 p-4">
+                                <div
+                                    class="h-[150px] rounded-xl bg-slate-900/90 border border-dashed border-esmeralda/40 flex flex-col items-center justify-center px-3 text-center">
+                                    <span class="text-base font-extrabold tracking-widest text-slate-100">KAVOD</span>
+                                    <span class="text-[11px] uppercase tracking-widest text-slate-400 mt-1">Mobile Auto
+                                        Detailing · Miami-Dade</span>
+                                </div>
+                            </div>
+                        </div>
+                        <dl class="text-sm text-slate-400 mb-6 text-left w-full space-y-2">
+                            <div>
+                                <dt class="font-semibold text-slate-200">Necesitaba</dt>
+                                <dd>Una presencia web para mostrar sus servicios de detailing móvil y recibir
+                                    cotizaciones.</dd>
+                            </div>
+                            <div>
+                                <dt class="font-semibold text-slate-200">Se construye</dt>
+                                <dd>Una plataforma con catálogo de servicios, formulario de cotización y diseño
+                                    orientado a conversión.</dd>
+                            </div>
+                            <div>
+                                <dt class="font-semibold text-slate-200">Entregado</dt>
+                                <dd>En desarrollo activo; previsto para el próximo mes.</dd>
+                            </div>
+                        </dl>
+                        <button type="button"
+                            class="boton-detalles w-full mt-auto border-2 border-slate-700 text-slate-300 py-2 rounded font-bold transition-colors duration-300 hover:bg-esmeralda hover:border-esmeralda hover:text-slate-950"
+                            data-modal-titulo="KAVOD Auto Detailing"
+                            data-modal-mensaje="Este sitio está actualmente en desarrollo. Pronto estará disponible. Si necesitas más información, escríbenos por WhatsApp.">
+                            Ver avance
+                        </button>
+                    </article>
+
+                    <!-- Proyecto 3: Próximamente -->
+                    <article
+                        class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
+                        <p class="font-bold mb-4 text-slate-100">Tu proyecto podría ser el próximo</p>
+                        <div class="mockup-browser w-full mb-6">
+                            <div class="mockup-bar" aria-hidden="true">
+                                <span class="mockup-dot bg-red-400"></span>
+                                <span class="mockup-dot bg-yellow-400"></span>
+                                <span class="mockup-dot bg-green-400"></span>
+                            </div>
+                            <div class="bg-gradient-to-br from-slate-800 via-slate-900 to-esmeralda/10 p-4">
+                                <div
+                                    class="h-[150px] rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-400 text-lg font-bold">
+                                    Próximamente</div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6">Aquí podría estar tu negocio. Cuéntanos qué necesitas y
+                            te mostramos cómo podría verse.</p>
+                        <a href="#contacto"
+                            class="enlace-vista w-full text-center border-2 border-slate-700 text-slate-300 py-2 rounded font-bold mt-auto transition-colors duration-300 hover:bg-esmeralda hover:border-esmeralda hover:text-slate-950">
+                            Quiero ser el próximo caso
+                        </a>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= VISTA: NOSOTROS (FIX: <main> → <div>) ================= -->
+        <div id="vista-nosotros" class="vista hidden">
+            <section id="nosotros" class="caja-animada bg-slate-900 px-6 md:px-10 py-20">
+                <h2 class="text-3xl font-bold text-center mb-16 text-slate-100">El origen de Page113</h2>
+
+                <div class="flex flex-col md:flex-row items-center justify-between mb-16 gap-8">
+                    <div class="w-full md:w-[45%]">
+                        <p class="text-lg leading-relaxed text-slate-400 text-justify md:text-left">
+                            Page113 nació entre ideas, prototipos y la necesidad de crear algo útil para nuestro
+                            trabajo de grado. Cuando empezamos a construir soluciones web reales, descubrimos una
+                            pasión: ayudar a emprendedores a crecer sin perder tiempo en lo técnico.
+                        </p>
                     </div>
-                    <dl class="text-sm text-slate-400 mb-6 text-left w-full space-y-2">
-                        <div>
-                            <dt class="font-semibold text-slate-200">Necesitaba</dt>
-                            <dd>Una presencia web para mostrar sus servicios de detailing móvil y recibir
-                                cotizaciones.</dd>
-                        </div>
-                        <div>
-                            <dt class="font-semibold text-slate-200">Se construye</dt>
-                            <dd>Una plataforma con catálogo de servicios, formulario de cotización y diseño orientado a
-                                conversión.</dd>
-                        </div>
-                        <div>
-                            <dt class="font-semibold text-slate-200">Entregado</dt>
-                            <dd>En desarrollo activo; previsto para el próximo mes.</dd>
-                        </div>
-                    </dl>
-                    <button type="button"
-                        class="boton-detalles w-full mt-auto border-2 border-slate-700 text-slate-300 py-2 rounded font-bold transition-colors duration-300 hover:bg-esmeralda hover:border-esmeralda hover:text-slate-950"
-                        data-modal-titulo="KAVOD Auto Detailing"
-                        data-modal-mensaje="Este sitio está actualmente en desarrollo. Pronto estará disponible. Si necesitas más información, escríbenos por WhatsApp.">
-                        Ver avance
-                    </button>
-                </article>
-
-                <!-- Proyecto 3: Próximamente -->
-                <article
-                    class="bg-slate-900 p-6 rounded-xl flex flex-col items-center border border-slate-800 transition-colors hover:border-esmeralda">
-                    <p class="font-bold mb-4 text-slate-100">Tu proyecto podría ser el próximo</p>
-                    <div class="mockup-browser w-full mb-6">
-                        <div class="mockup-bar" aria-hidden="true">
-                            <span class="mockup-dot bg-red-400"></span>
-                            <span class="mockup-dot bg-yellow-400"></span>
-                            <span class="mockup-dot bg-green-400"></span>
-                        </div>
-                        <div class="bg-gradient-to-br from-slate-800 via-slate-900 to-esmeralda/10 p-4">
-                            <div
-                                class="h-[150px] rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-400 text-lg font-bold">
-                                Próximamente</div>
-                        </div>
-                    </div>
-                    <p class="text-sm text-slate-400 mb-6">Aquí podría estar tu negocio. Cuéntanos qué necesitas y te
-                        mostramos cómo podría verse.</p>
-                    <a href="#contacto"
-                        class="enlace-vista w-full text-center border-2 border-slate-700 text-slate-300 py-2 rounded font-bold mt-auto transition-colors duration-300 hover:bg-esmeralda hover:border-esmeralda hover:text-slate-950">
-                        Quiero ser el próximo caso
-                    </a>
-                </article>
-            </div>
-        </section>
-    </main>
-
-    <!-- ================= VISTA: NOSOTROS ================= -->
-    <main id="vista-nosotros" class="vista hidden">
-        <section id="nosotros" class="caja-animada bg-slate-900 px-6 md:px-10 py-20">
-            <h2 class="text-3xl font-bold text-center mb-16 text-slate-100">El origen de Page113</h2>
-
-            <div class="flex flex-col md:flex-row items-center justify-between mb-16 gap-8">
-                <div class="w-full md:w-[45%]">
-                    <p class="text-lg leading-relaxed text-slate-400 text-justify md:text-left">
-                        Page113 nació entre ideas, prototipos y la necesidad de crear algo útil para nuestro trabajo de
-                        grado. Cuando empezamos a construir soluciones web reales, descubrimos una pasión: ayudar a
-                        emprendedores a crecer sin perder tiempo en lo técnico.
-                    </p>
-                </div>
-                <div
-                    class="w-full md:w-[45%] overflow-hidden rounded-xl shadow-lg border-2 border-esmeralda shadow-emerald-500/10">
-                    <img src="img/photo-abner.PNG" alt="Abner programando" width="600" height="320" loading="lazy"
-                        decoding="async" class="w-full h-[250px] md:h-[320px] object-cover object-center">
-                </div>
-            </div>
-
-            <div class="flex flex-col md:flex-row-reverse items-center justify-between gap-8">
-                <div class="w-full md:w-[45%]">
-                    <p class="text-lg leading-relaxed text-slate-400 text-justify md:text-left">
-                        ¿Por qué 113? Porque <strong class="text-slate-100">A</strong> y <strong
-                            class="text-slate-100">M</strong> se convierten en una identidad. Ese código visual inspiró
-                        el nombre de la agencia y la forma en que representamos la creatividad y el trabajo en equipo:
-                        un dato técnico convertido en marca.
-                    </p>
-                </div>
-                <div
-                    class="w-full md:w-[45%] bg-gradient-to-br from-esmeralda to-slate-900 text-white h-[250px] flex items-center justify-center rounded-xl font-bold p-6 text-center shadow-lg border-2 border-esmeralda shadow-emerald-500/10">
-                    <div>
-                        <div class="text-5xl mb-3">AM</div>
-                        <div class="text-lg">Page113</div>
+                    <div
+                        class="w-full md:w-[45%] overflow-hidden rounded-xl shadow-lg border-2 border-esmeralda shadow-emerald-500/10">
+                        <img src="img/photo-abner.PNG" alt="Abner programando" width="600" height="320" loading="lazy"
+                            decoding="async" class="w-full h-[250px] md:h-[320px] object-cover object-center">
                     </div>
                 </div>
-            </div>
-        </section>
-    </main>
 
-    <!-- ================= VISTA: CONTACTO (con formulario de diagnóstico) ================= -->
-    <main id="vista-contacto" class="vista hidden">
-        <section id="contacto" class="bg-slate-950 px-6 md:px-10 py-20 text-center border-t border-slate-800">
-            <div class="max-w-3xl mx-auto">
-                <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Contáctanos</p>
-                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-slate-100">Hablemos sobre tu próximo proyecto</h2>
-                <p class="text-slate-400 mb-8">Te ayudamos a convertir tu idea en una presencia digital sólida, rápida
-                    y bien posicionada.</p>
-                <a href="https://wa.me/593979099282?text=Hola%20equipo%20de%20Page113,%20deseo%20cotizar%20una%20p%C3%A1gina%20web"
-                    target="_blank" rel="noopener noreferrer"
-                    class="inline-block bg-emerald-500 text-slate-950 px-8 py-4 rounded-xl font-bold shadow-lg shadow-emerald-500/20 hover:bg-emerald-400 transition-all">Cotizar
-                    por WhatsApp</a>
-
-                <!-- FORMULARIO DE DIAGNÓSTICO -->
-                <div class="max-w-lg mx-auto mt-12 bg-slate-900 border border-slate-800 rounded-2xl p-8 text-left">
-                    <h3 class="text-xl font-bold text-slate-100 mb-2">O cuéntanos un poco más</h3>
-                    <p class="text-sm text-slate-400 mb-6">Tres preguntas rápidas para orientarte mejor.</p>
-                    <form id="form-diagnostico" class="space-y-4">
+                <div class="flex flex-col md:flex-row-reverse items-center justify-between gap-8">
+                    <div class="w-full md:w-[45%]">
+                        <p class="text-lg leading-relaxed text-slate-400 text-justify md:text-left">
+                            ¿Por qué 113? Porque <strong class="text-slate-100">A</strong> y <strong
+                                class="text-slate-100">M</strong> se convierten en una identidad. Ese código visual
+                            inspiró el nombre de la agencia y la forma en que representamos la creatividad y el trabajo
+                            en equipo: un dato técnico convertido en marca.
+                        </p>
+                    </div>
+                    <div
+                        class="w-full md:w-[45%] bg-gradient-to-br from-esmeralda to-slate-900 text-white h-[250px] flex items-center justify-center rounded-xl font-bold p-6 text-center shadow-lg border-2 border-esmeralda shadow-emerald-500/10">
                         <div>
-                            <label for="etapa" class="block text-sm font-semibold text-slate-300 mb-2">¿En qué etapa
-                                está tu negocio?</label>
-                            <select id="etapa" required
-                                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500">
-                                <option value="">Selecciona una opción</option>
-                                <option value="solo tengo la idea">Solo tengo la idea</option>
-                                <option value="estoy empezando / en marcha">Estoy empezando / en marcha</option>
-                                <option value="ya tengo negocio consolidado">Ya tengo negocio consolidado</option>
-                            </select>
+                            <div class="text-5xl mb-3">AM</div>
+                            <div class="text-lg">Page113</div>
                         </div>
-                        <div>
-                            <label for="objetivo" class="block text-sm font-semibold text-slate-300 mb-2">¿Qué buscas
-                                con tu web?</label>
-                            <select id="objetivo" required
-                                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500">
-                                <option value="">Selecciona una opción</option>
-                                <option value="conseguir más clientes">Conseguir más clientes</option>
-                                <option value="mostrar mis servicios">Mostrar mis servicios</option>
-                                <option value="vender productos en línea">Vender productos en línea</option>
-                                <option value="otro objetivo">Otro objetivo</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="contacto-pref" class="block text-sm font-semibold text-slate-300 mb-2">Tu
-                                WhatsApp o email</label>
-                            <input type="text" id="contacto-pref" required
-                                placeholder="Ej: +593 ... o correo@..."
-                                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500">
-                        </div>
-                        <button type="submit"
-                            class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3 rounded-xl transition-all">Enviar
-                            por WhatsApp</button>
-                    </form>
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
+        </div>
+
+        <!-- ================= VISTA: CONTACTO (FIX: <main> → <div>) ================= -->
+        <div id="vista-contacto" class="vista hidden">
+            <section id="contacto" class="bg-slate-950 px-6 md:px-10 py-20 text-center border-t border-slate-800">
+                <div class="max-w-3xl mx-auto">
+                    <p class="text-esmeralda font-bold uppercase tracking-widest mb-4">Contáctanos</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-slate-100">Hablemos sobre tu próximo proyecto
+                    </h2>
+                    <p class="text-slate-400 mb-8">Te ayudamos a convertir tu idea en una presencia digital sólida,
+                        rápida y bien posicionada.</p>
+                    <a href="https://wa.me/593979099282?text=Hola%20equipo%20de%20Page113,%20deseo%20cotizar%20una%20p%C3%A1gina%20web"
+                        target="_blank" rel="noopener noreferrer"
+                        class="inline-block bg-emerald-500 text-slate-950 px-8 py-4 rounded-xl font-bold shadow-lg shadow-emerald-500/20 hover:bg-emerald-400 transition-all">Cotizar
+                        por WhatsApp</a>
+
+                    <!-- FORMULARIO DE DIAGNÓSTICO -->
+                    <div class="max-w-lg mx-auto mt-12 bg-slate-900 border border-slate-800 rounded-2xl p-8 text-left">
+                        <h3 class="text-xl font-bold text-slate-100 mb-2">O cuéntanos un poco más</h3>
+                        <p class="text-sm text-slate-400 mb-6">Tres preguntas rápidas para orientarte mejor.</p>
+                        <form id="form-diagnostico" class="space-y-4">
+                            <div>
+                                <label for="etapa" class="block text-sm font-semibold text-slate-300 mb-2">¿En qué
+                                    etapa está tu negocio?</label>
+                                <select id="etapa" required
+                                    class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500">
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="solo tengo la idea">Solo tengo la idea</option>
+                                    <option value="estoy empezando / en marcha">Estoy empezando / en marcha</option>
+                                    <option value="ya tengo negocio consolidado">Ya tengo negocio consolidado</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="objetivo" class="block text-sm font-semibold text-slate-300 mb-2">¿Qué
+                                    buscas con tu web?</label>
+                                <select id="objetivo" required
+                                    class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500">
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="conseguir más clientes">Conseguir más clientes</option>
+                                    <option value="mostrar mis servicios">Mostrar mis servicios</option>
+                                    <option value="vender productos en línea">Vender productos en línea</option>
+                                    <option value="otro objetivo">Otro objetivo</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="contacto-pref" class="block text-sm font-semibold text-slate-300 mb-2">Tu
+                                    WhatsApp o email</label>
+                                <input type="text" id="contacto-pref" required
+                                    placeholder="Ej: +593 ... o correo@..."
+                                    class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-emerald-500">
+                            </div>
+                            <button type="submit"
+                                class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3 rounded-xl transition-all">Enviar
+                                por WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
     </main>
 
     <!-- ================= FOOTER ================= -->
@@ -800,7 +814,7 @@
         </svg>
     </a>
 
-    <!-- Script mínimo para el formulario de diagnóstico -->
+    <!-- Script del formulario de diagnóstico (FIX: fallback de popup igual que en enviarIdeaWhatsApp) -->
     <script>
         (function () {
             const form = document.getElementById('form-diagnostico');
@@ -812,7 +826,11 @@
                 const pref = document.getElementById('contacto-pref').value.trim();
                 if (!etapa || !objetivo || !pref) return;
                 const msg = `Hola Page113, mi negocio está en etapa "${etapa}" y mi objetivo con la web es "${objetivo}". Mi contacto: ${pref}.`;
-                window.open('https://wa.me/593979099282?text=' + encodeURIComponent(msg), '_blank');
+                const url = 'https://wa.me/593979099282?text=' + encodeURIComponent(msg);
+                const ventana = window.open(url, '_blank', 'noopener,noreferrer');
+                if (!ventana) {
+                    window.location.href = url; // fallback si el navegador bloquea el popup
+                }
             });
         })();
     </script>
